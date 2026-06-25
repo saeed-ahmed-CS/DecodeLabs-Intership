@@ -1,1 +1,4 @@
- Simple Python Chatbot created by using python 
+ # Chatbot Python
+
+ # Simple rule-based chatbot
+
